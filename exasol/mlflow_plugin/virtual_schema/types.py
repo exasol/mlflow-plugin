@@ -4,4 +4,4 @@ from typing import (
 )
 
 JsonObject: TypeAlias = dict[str, Any]
-PropertiesDict: TypeAlias = dict[str, str | None]
+PropertiesDict: TypeAlias = dict[str, Any]
