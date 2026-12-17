@@ -2,9 +2,9 @@
 
 ## Summary
 
-This release switches to [Trusted Publishing](https://docs.pypi.org/trusted-publishers/).
+This release adds support for accessing the MLflow REST API via an Exasol Virtual Schema and fixes a bug where array values returned by the REST API were not correctly converted to comma-separated strings.
 
-This release adds support for accessing the MLflow REST API via an Exasol Virtual Schema. It also fixes a bug where array values returned by the REST API were not correctly converted to comma-separated strings.
+Finally the release switches to [Trusted Publishing](https://docs.pypi.org/trusted-publishers/).
 
 ## Features
 
@@ -44,6 +44,4 @@ This release adds support for accessing the MLflow REST API via an Exasol Virtua
 * #122: Added CI check to verify generated parts of the documentation are up-to-date
 * #133: Updated to `exasol-toolbox` 10.4.0
 * #152: Removed support for Python 3.10, re-added support for Python 3.14, and updated to exasol-toolbox version 12.0.0
-## Refactorings
-
 * #158: Switched to Trusted Publishing
